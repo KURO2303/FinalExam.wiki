@@ -44,27 +44,29 @@ Yêu cầu:
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
 
-2. Đăng nhập
+2. Đăng nhập (Login)
 
-2.1 Màn hình đăng nhập đầu tiên 
+2.1 Login Code
 
-![image](https://github.com/KURO2303/KuRo/blob/main/ManHinhMoDau.png)
+2.2 Màn hình đăng nhập đầu tiên 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhChinh.png)
 
 Màn hình đăng nhập cho 2 sự lựa chọn: Employee (Dành cho nhân viên và quản lí khách sạn) và Guest (Dành cho khách hàng)
 
-2.1.1 Màn hình đăng nhập của Guest
+2.2.1 Màn hình đăng nhập của Guest
 
 Màn hình chính sau khi đăng nhập của Guest:
 
-![image](https://github.com/KURO2303/KuRo/blob/main/GuestFace.png)
+![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhKhachHang.png)
 
 Màn hinh đăng nhập dành cho khách hàng (Guest) không cần tên đăng nhập và mật khẩu, do đó giúp khách hàng tiện lợi hơn trong việc đặt phòng.
 
-2.1.2 Màn hình đăng nhập dành cho Employee:
+2.2.2 Màn hình đăng nhập dành cho Employee:
 
 Màn hình đăng nhập của Employee:
 
-![image](https://github.com/KURO2303/KuRo/blob/main/EmployeeFace.png)
+![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhEmployee.png)
 
 Màn hình đăng nhập của nhân viên (Employee) cần tên đăng nhập và mật khẩu nhằm đảm bảo an toàn thông tin của khách sạn cũng như của khách hàng.
 
@@ -76,5 +78,8 @@ Màn hình đăng nhập của nhân viên (Employee) cần tên đăng nhập v
 
 3.2 Chức năng xem phòng (View Room)
 
+![image](https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
 
-Chức năng View Room giúp khách hàng có thể xem qua Các loại phòng, giá thành mỗi loại và số phòng khả dụng; giúp khách hàng dễ dàng và tiện lợi hơn trong việc lựa chọn loại phòng phù hợp với nhu cầu sử dụng.
+- Chức năng View Room giúp khách hàng có thể xem qua Các loại phòng, giá thành mỗi loại và số phòng khả dụng; giúp khách hàng dễ dàng và tiện lợi hơn trong việc lựa chọn loại phòng phù hợp với nhu cầu sử dụng.
+
+- 
