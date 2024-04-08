@@ -1,0 +1,45 @@
+GROUP #19:
+
+Thành viên :
+
+Nguyễn Gia Bảo
+
+ID: KURO2303
+
+Chữ ký: 
+
+Bùi Minh Đức
+
+ID: ducbui2005hadd
+
+Chữ ký:
+
+Bài tập lớn: Bài 01: 
+Xây dựng ứng dụng quản lý khách sạn.
+
+Yêu cầu:
+- Giao diện cửa sổ JavaFX.
+- Có chức năng quản lý phòng.
+
++ Thêm, sửa, xóa phòng.
+
++ Liệt kê phòng còn trống hay không còn trống. - Có chức năng đặt phòng, trả phòng.
+
++ Khi xử lý chức năng này cần có thêm thông tin khách hàng đặt phòng. - Dữ liệu được lưu trữ xuống file nhị phân
+
++ Cần tạo các lớp liên quan đến “phòng” để đọc, ghi xuống file.
+- Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn như ArrayList, LinkedList, Map, ....
+- Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách tìm hiểu về bài toán quản lý khách sạn (tùy chọn).
+
+
+
+1.Sơ đồ khối:
+
+1.1 UML Sequence Diagram
+
+
+![image](https://github.com/KURO2303/KuRo/assets/160729722/fad48956-e179-4ced-a948-d597572982bf)
+
+1.2 UML Component Diagram
+
+![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
