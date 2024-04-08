@@ -73,3 +73,8 @@ Màn hình đăng nhập của nhân viên (Employee) cần tên đăng nhập v
 3.1 Guest Functions UML Diagram 
 
 ![image](https://github.com/KURO2303/KuRo/blob/main/GuestUMLDiagram.drawio.png)
+
+3.2 Chức năng xem phòng (View Room)
+
+
+Chức năng View Room giúp khách hàng có thể xem qua Các loại phòng, giá thành mỗi loại và số phòng khả dụng; giúp khách hàng dễ dàng và tiện lợi hơn trong việc lựa chọn loại phòng phù hợp với nhu cầu sử dụng.
