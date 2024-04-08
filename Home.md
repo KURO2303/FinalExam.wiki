@@ -43,3 +43,9 @@ Yêu cầu:
 1.2 UML Component Diagram
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
+
+2. Đăng nhập
+
+2.1 Màn hình đăng nhập đầu tiên 
+
+![image](https://discord.com/channels/@me/1162790763185324095/1226089734862934048)
