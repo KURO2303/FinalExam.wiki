@@ -49,3 +49,13 @@ Yêu cầu:
 2.1 Màn hình đăng nhập đầu tiên 
 
 ![image](https://github.com/KURO2303/KuRo/blob/main/ManHinhMoDau.png)
+
+Màn hình đăng nhập cho 2 sự lựa chọn: Employee (Dành cho nhân viên và quản lí khách sạn) và Guest (Dành cho khách hàng)
+
+2.1.1 Màn hình đăng nhập của Guest
+
+Màn hình chính sau khi đăng nhập của Guest:
+
+![image](https://github.com/KURO2303/KuRo/blob/main/GuestFace.png)
+
+Màn hinh đăng nhập dành cho khách hàng (Guest) không cần tên đăng nhập và mật khẩu, do đó giúp khách hàng tiện lợi hơn trong việc đặt phòng.
