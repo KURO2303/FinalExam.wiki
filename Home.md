@@ -48,4 +48,4 @@ Yêu cầu:
 
 2.1 Màn hình đăng nhập đầu tiên 
 
-![image](https://discord.com/channels/@me/1162790763185324095/1226089734862934048)
+![image](https://github.com/KURO2303/KuRo/blob/main/ManHinhMoDau.png)
