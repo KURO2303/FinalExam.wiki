@@ -59,3 +59,17 @@ Màn hình chính sau khi đăng nhập của Guest:
 ![image](https://github.com/KURO2303/KuRo/blob/main/GuestFace.png)
 
 Màn hinh đăng nhập dành cho khách hàng (Guest) không cần tên đăng nhập và mật khẩu, do đó giúp khách hàng tiện lợi hơn trong việc đặt phòng.
+
+2.1.2 Màn hình đăng nhập dành cho Employee:
+
+Màn hình đăng nhập của Employee:
+
+![image](https://github.com/KURO2303/KuRo/blob/main/EmployeeFace.png)
+
+Màn hình đăng nhập của nhân viên (Employee) cần tên đăng nhập và mật khẩu nhằm đảm bảo an toàn thông tin của khách sạn cũng như của khách hàng.
+
+3. Các chức năng cho khách hàng (Guest functions)
+
+3.1 Guest Functions UML Diagram 
+
+![image](https://github.com/KURO2303/KuRo/blob/main/GuestUMLDiagram.drawio.png)
