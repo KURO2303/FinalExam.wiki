@@ -70,9 +70,11 @@ Màn hình đăng nhập của Employee:
 
 Màn hình đăng nhập của nhân viên (Employee) cần tên đăng nhập và mật khẩu nhằm đảm bảo an toàn thông tin của khách sạn cũng như của khách hàng.
 
-Ex: Username: DucK123
+Ex: 
 
-    Password: 123456
+Username: DucK123
+
+Password: 123456
 
 3. Các chức năng cho khách hàng (Guest functions)
 
