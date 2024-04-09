@@ -51,31 +51,55 @@ Yêu cầu:
 2.1.1 Guest's Login Code
 
 2.1.2 Employee's Login Code
-//*
+
+
 @FXML
+
     void LoginClicked(ActionEvent event) {//LOGIN CHECK
+
         String username = hiUser.getText();
+
         String password = hiPass.getText();
+
         if (username.equals("DucK123") && password.equals("123456")){
+
             try {
+
                 Parent mainInterface = FXMLLoader.load(getClass().getResource("MI.fxml"));
+
                 Scene mainScene = new Scene(mainInterface); 
+
                 Stage window = (Stage)((Button) event.getSource()).getScene().getWindow(); 
+
                 window.setScene(mainScene);
+
                 window.show();
+
             } catch (IOException e) {}
+
         } else{
+
             try {
+
                 FXMLLoader loader = new FXMLLoader(getClass().getResource("Invalid.fxml"));
+
                 Parent root = loader.load();
+
                 Scene scene = new Scene(root);
+
                 Stage stage = (Stage) ((Button) event.getSource()).getScene().getWindow();
+
                 stage.setScene(scene);
+
                 stage.show();
+
             } catch (IOException e) {}
+
         }
+
     }
-*//
+
+
 
 2.2 Màn hình đăng nhập đầu tiên 
 
