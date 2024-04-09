@@ -51,7 +51,7 @@ Yêu cầu:
 2.1.1 Guest's Login Code
 
 2.1.2 Employee's Login Code
-
+//*
 @FXML
     void LoginClicked(ActionEvent event) {//LOGIN CHECK
         String username = hiUser.getText();
@@ -75,7 +75,7 @@ Yêu cầu:
             } catch (IOException e) {}
         }
     }
-
+*//
 
 2.2 Màn hình đăng nhập đầu tiên 
 
