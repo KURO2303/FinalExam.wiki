@@ -55,7 +55,7 @@ Yêu cầu:
 
 @FXML
 
-    void LoginClicked(ActionEvent event) {//LOGIN CHECK
+    void LoginClicked(ActionEvent event) {  //LOGIN CHECK
 
         String username = hiUser.getText();
 
