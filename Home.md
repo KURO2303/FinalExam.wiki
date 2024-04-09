@@ -1,16 +1,16 @@
-GROUP #19:
+### **GROUP #19: Final Exam**
 
 Thành viên :
 
 Nguyễn Gia Bảo
 
-ID: KURO2303
+ID: KURO2303 (https://github.com/KURO2303)
 
 Chữ ký: 
 
 Bùi Minh Đức
 
-ID: ducbui2005hadd
+ID: ducbui2005hadd (https://github.com/ducbui2005hadd)
 
 Chữ ký:
 
