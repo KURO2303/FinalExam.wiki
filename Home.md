@@ -137,16 +137,4 @@ Password: 123456
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
 
-- Chức năng View Room giúp khách hàng có thể xem qua Các loại phòng, giá thành mỗi loại và số phòng khả dụng; giúp khách hàng dễ dàng và tiện lợi hơn trong việc lựa chọn loại phòng phù hợp với nhu cầu sử dụng.
 
-- 
-
-3.3 Chức năng đặt phòng (Book a room)
-
-3.4 Chức năng hủy đặt phòng (Cancel Booking)
-
-4. Các chức năng cho nhân viên và quản lí khách sạn (Employee Functions)
-
-4.1 Employee Fuction UML Diagram
-
-4.2
