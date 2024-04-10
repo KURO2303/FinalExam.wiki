@@ -34,18 +34,25 @@ Chữ ký:
 
  + Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách tìm hiểu về bài toán quản lý khách sạn (tùy chọn).
 
+***
+### 1. Giới thiệu 
 
+Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạn với 2 mục tiêu chính:
+
+1. Có thể đọc hiểu và thực hành các bài tập về lập trình hướng đối tượng (OOP)
+
+2. Có thể làm và xây dựng ứng dụng bằng JavaFX và các ứng dụng liên quan
 
 
 ***
-### 1. Sơ đồ khối: 
+### 2. Sơ đồ khối: 
 
-1.1 UML Sequence Diagram
+2.1 UML Sequence Diagram
 
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/fad48956-e179-4ced-a948-d597572982bf)
 
-1.2 UML Component Diagram
+2.2 UML Component Diagram
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
 
