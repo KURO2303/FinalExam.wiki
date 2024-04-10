@@ -21,7 +21,7 @@ Chữ ký:
  - Giao diện cửa sổ JavaFX.
  - Có chức năng quản lý phòng.
 
->   * + Thêm, sửa, xóa phòng.
+>   + Thêm, sửa, xóa phòng.
 
 >   + Liệt kê phòng còn trống hay không còn trống. - Có chức năng đặt phòng, trả phòng.
 
