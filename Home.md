@@ -73,13 +73,13 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhChinh.png)
 
-Màn hình chính cho 2 lựa chọn đăng nhập: Dành cho Khách hàng (Guest) hoặc dành cho Nhân viên và quản lý khách sạn (Employee)
+_Màn hình chính cho 2 lựa chọn đăng nhập: Dành cho Khách hàng (Guest) hoặc dành cho Nhân viên và quản lý khách sạn (Employee)_
 
 ## 3.2 Màn hình chính dành cho Khách hàng (Guest)
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhKhachHang.png)
 
-Màn hình chính dành cho khách có giao diện đơn giản thoải mái để tiện lợi hơn cho khách hàng trong việc đăng kí phòng cũng như hủy, trả phòng.
+_Màn hình chính dành cho khách có giao diện đơn giản thoải mái để tiện lợi hơn cho khách hàng trong việc đăng kí phòng cũng như hủy, trả phòng._
 
 ### 3.2.a Chức năng xem phòng (View room)
 
@@ -87,49 +87,49 @@ Màn hình chính dành cho khách có giao diện đơn giản thoải mái đ�
 
 ### 3.2.b Chức năng đặt phòng (Book a room)
 
-Khi đặt phòng sẽ có một phiếu điền thông tin như sau:
+_Khi đặt phòng sẽ có một phiếu điền thông tin như sau:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/DatPhong.png)
 
-Nếu như khách hàng điền thiếu thông tin hoặc điền sai thông tin bất kì, một thông báo sẽ hiện ra: 
+_Nếu như khách hàng điền thiếu thông tin hoặc điền sai thông tin bất kì, một thông báo sẽ hiện ra: _
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/NoIn4.png)
 
-Nếu như điền đầy đủ thông tin, ví dụ như phiếu dưới đây, yêu cầu đặt phòng sẽ được gửi đi:
+_Nếu như điền đầy đủ thông tin, ví dụ như phiếu dưới đây, yêu cầu đặt phòng sẽ được gửi đi:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/HaveIn4.png)
 
 ### 3.2.c Chức năng hủy phòng (Cancel Booking)
 
-Khi chưa có thông tin đặt phòng hoặc thông tin không chính xác, khi hủy phòng sẽ hiện lên thông báo 
+_Khi chưa có thông tin đặt phòng hoặc thông tin không chính xác, khi hủy phòng sẽ hiện lên thông báo:  _
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/CancelBookingNoIn4.png)
 
-Khi thông tin đặt phòng đã được nhận và có lệnh hủy đặt phòng, thông báo sẽ hiện ra: 
+_Khi thông tin đặt phòng đã được nhận và có lệnh hủy đặt phòng, thông báo sẽ hiện ra:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/AreYouWannaCancel.png)
 
-Nếu chọn "Yes" một thông báo đã hủy phòng sẽ hiện ra: 
+_Nếu chọn "Yes" một thông báo đã hủy phòng sẽ hiện ra: _
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/Canceled.png)
 
-Nếu chọn "No", khách vẫn sẽ ở lại trang chính của khách hàng.
+_Nếu chọn "No", khách vẫn sẽ ở lại trang chính của khách hàng._
 
 ## 3.3 Màn hình chính dành cho Nhân viên và quản lý khách sạn (Employee)
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhEmployee.png)
 
-Màn hình chính của Employee giúp nhân viên có thể thêm khách, từ chối nhận khách cũng như in hóa đơn tiền phòng. 
+_Màn hình chính của Employee giúp nhân viên có thể thêm khách, từ chối nhận khách cũng như in hóa đơn tiền phòng. _
 
 ### 3.3.a Nhận - từ chối đơn đặt phòng của khách
 
-Khi có đơn đặt phòng của khách sẽ hiện ra ở cửa sổ "Add":
+_Khi có đơn đặt phòng của khách sẽ hiện ra ở cửa sổ "Add":_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/EmployeeAdd.png)
 
-Nếu như ấn "Add" thông tin của khách sẽ được nhận
+_Nếu như ấn "Add" thông tin của khách sẽ được nhận_
 
-Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông báo sau: 
+_Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông báo sau: _
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/RejectGuest.png)
 
@@ -137,11 +137,11 @@ Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông bá
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/PrintScreen.png)
 
-Ấn vào "Bill to", một hóa đơn đầy đủ thông tin của khách hàng sẽ hiện ra, ví dụ: 
+_Ấn vào "Bill to", một hóa đơn đầy đủ thông tin của khách hàng sẽ hiện ra, ví dụ: _
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/FullBill.png)
 
-Sau khi ấn "Print" một thông báo sẽ hiện ra: 
+_Sau khi ấn "Print" một thông báo sẽ hiện ra: _
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/EndEmployee.png)
 
@@ -161,7 +161,7 @@ Sau khi ấn "Print" một thông báo sẽ hiện ra:
     }
 ```
 
-Để Login vào Employee, nhóm đã dùng vòng lặp if-else để kiểm tra tính chính xác của Username và Password
+Để Login vào Employee, nhóm đã dùng vòng lặp if-else để kiểm tra tính chính xác của Username và Password:
 
 ```Java
 @FXML
@@ -188,9 +188,6 @@ Sau khi ấn "Print" một thông báo sẽ hiện ra:
         }
     }
 ```
-
-Để gọi các FXML khác nhau, ví dụ như [Employee Interfaces}:
-
 
 # 5.Tài liệu tham khảo 
 
