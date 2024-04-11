@@ -85,7 +85,17 @@ Màn hình chính dành cho khách có giao diện đơn giản thoải mái đ�
 
 ### 3.2.b Chức năng đặt phòng (Book a room)
 
+Khi đặt phòng sẽ có một phiếu điền thông tin như sau:
+
 ![image](https://github.com/KURO2303/FinalExam/blob/main/DatPhong.png)
+
+Nếu như khách hàng điền thiếu thông tin hoặc điền sai thông tin bất kì, một thông báo sẽ hiện ra: 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/NoIn4.png)
+
+Nếu như điền đầy đủ thông tin, ví dụ như phiếu dưới đây, yêu cầu đặt phòng sẽ được gửi đi:
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/HaveIn4.png)
 
 ### 3.2.c Chức năng hủy phòng (Cancel Booking)
 
@@ -101,4 +111,37 @@ Nếu chọn "Yes" một thông báo đã hủy phòng sẽ hiện ra:
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/Canceled.png)
 
-Nếu chọn "No", bạn vẫn sẽ ở lại trang chính của khách hàng.
+Nếu chọn "No", khách vẫn sẽ ở lại trang chính của khách hàng.
+
+## 3.3 Màn hình chính dành cho Nhân viên và quản lý khách sạn (Employee)
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhEmployee.png)
+
+Màn hình chính của Employee giúp nhân viên có thể thêm khách, từ chối nhận khách cũng như in hóa đơn tiền phòng. 
+
+### 3.3.a Nhận - từ chối đơn đặt phòng của khách
+
+Khi có đơn đặt phòng của khách sẽ hiện ra ở cửa sổ "Add":
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/EmployeeAdd.png)
+
+Nếu như ấn "Add" thông tin của khách sẽ được nhận
+
+Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông báo sau: 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/RejectGuest.png)
+
+### 3.3.b In hóa đơn (Print Bill)
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/PrintScreen.png)
+
+Ấn vào "Bill to", một hóa đơn đầy đủ thông tin của khách hàng sẽ hiện ra, ví dụ: 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/FullBill.png)
+
+Sau khi ấn "Print" một thông báo sẽ hiện ra: 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/EndEmployee.png)
+
+***
+# 4.Code
