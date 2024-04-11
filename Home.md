@@ -79,6 +79,26 @@ Màn hình chính cho 2 lựa chọn đăng nhập: Dành cho Khách hàng (Gues
 
 Màn hình chính dành cho khách có giao diện đơn giản thoải mái để tiện lợi hơn cho khách hàng trong việc đăng kí phòng cũng như hủy, trả phòng.
 
-### 3.2.a Chức năng xem phòng
+### 3.2.a Chức năng xem phòng (View room)
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
+
+### 3.2.b Chức năng đặt phòng (Book a room)
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/DatPhong.png)
+
+### 3.2.c Chức năng hủy phòng (Cancel Booking)
+
+Khi chưa có thông tin đặt phòng hoặc thông tin không chính xác, khi hủy phòng sẽ hiện lên thông báo 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/CancelBookingNoIn4.png)
+
+Khi thông tin đặt phòng đã được nhận và có lệnh hủy đặt phòng, thông báo sẽ hiện ra: 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/AreYouWannaCancel.png)
+
+Nếu chọn "Yes" một thông báo đã hủy phòng sẽ hiện ra: 
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/Canceled.png)
+
+Nếu chọn "No", bạn vẫn sẽ ở lại trang chính của khách hàng.
