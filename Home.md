@@ -81,4 +81,4 @@ Màn hình chính dành cho khách có giao diện đơn giản thoải mái đ�
 
 ### 3.2.a Chức năng xem phòng
 
-![image] (https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
+![image](https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
