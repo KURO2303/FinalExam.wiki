@@ -1,4 +1,4 @@
-### **GROUP #19: Final Exam Xây dựng ứng dụng quản lý khách sạn.**
+# **GROUP #19: Final Exam Xây dựng ứng dụng quản lý khách sạn.**
 
 Thành viên :
 
@@ -35,7 +35,7 @@ Chữ ký:
  + Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách tìm hiểu về bài toán quản lý khách sạn (tùy chọn).
 
 ***
-### 1. Giới thiệu 
+# 1. Giới thiệu 
 
 Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạn với 2 mục tiêu chính:
 
@@ -45,7 +45,7 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 
 
 ***
-### 2. Sơ đồ khối: 
+# 2. Sơ đồ khối: 
 
 ## 2.1 UML Sequence Diagram
 
@@ -65,7 +65,7 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 ![image](https://github.com/KURO2303/FinalExam/blob/main/EmployeeActivitice.png)
 
 ***
-### 3. Giao diện 
+# 3. Giao diện 
 
 ## 3.1 Màn hình chính
 
@@ -79,6 +79,6 @@ Màn hình chính cho 2 lựa chọn đăng nhập: Dành cho Khách hàng (Gues
 
 Màn hình chính dành cho khách có giao diện đơn giản thoải mái để tiện lợi hơn cho khách hàng trong việc đăng kí phòng cũng như hủy, trả phòng.
 
-# 3.2.a Chức năng xem phòng
+### 3.2.a Chức năng xem phòng
 
 ![image] (https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
