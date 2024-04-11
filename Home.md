@@ -91,7 +91,7 @@ _Khi đặt phòng sẽ có một phiếu điền thông tin như sau:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/DatPhong.png)
 
-_Nếu như khách hàng điền thiếu thông tin hoặc điền sai thông tin bất kì, một thông báo sẽ hiện ra: _
+_Nếu như khách hàng điền thiếu thông tin hoặc điền sai thông tin bất kì, một thông báo sẽ hiện ra:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/NoIn4.png)
 
@@ -101,7 +101,7 @@ _Nếu như điền đầy đủ thông tin, ví dụ như phiếu dưới đây
 
 ### 3.2.c Chức năng hủy phòng (Cancel Booking)
 
-_Khi chưa có thông tin đặt phòng hoặc thông tin không chính xác, khi hủy phòng sẽ hiện lên thông báo:  _
+_Khi chưa có thông tin đặt phòng hoặc thông tin không chính xác, khi hủy phòng sẽ hiện lên thông báo:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/CancelBookingNoIn4.png)
 
@@ -109,7 +109,7 @@ _Khi thông tin đặt phòng đã được nhận và có lệnh hủy đặt p
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/AreYouWannaCancel.png)
 
-_Nếu chọn "Yes" một thông báo đã hủy phòng sẽ hiện ra: _
+_Nếu chọn "Yes" một thông báo đã hủy phòng sẽ hiện ra:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/Canceled.png)
 
@@ -119,7 +119,7 @@ _Nếu chọn "No", khách vẫn sẽ ở lại trang chính của khách hàng.
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhEmployee.png)
 
-_Màn hình chính của Employee giúp nhân viên có thể thêm khách, từ chối nhận khách cũng như in hóa đơn tiền phòng. _
+_Màn hình chính của Employee giúp nhân viên có thể thêm khách, từ chối nhận khách cũng như in hóa đơn tiền phòng._
 
 ### 3.3.a Nhận - từ chối đơn đặt phòng của khách
 
@@ -129,7 +129,7 @@ _Khi có đơn đặt phòng của khách sẽ hiện ra ở cửa sổ "Add":_
 
 _Nếu như ấn "Add" thông tin của khách sẽ được nhận_
 
-_Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông báo sau: _
+_Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông báo sau:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/RejectGuest.png)
 
@@ -137,18 +137,18 @@ _Nếu như ấn "Reject" bên phía khách hàng sẽ nhận được thông b�
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/PrintScreen.png)
 
-_Ấn vào "Bill to", một hóa đơn đầy đủ thông tin của khách hàng sẽ hiện ra, ví dụ: _
+_Ấn vào "Bill to", một hóa đơn đầy đủ thông tin của khách hàng sẽ hiện ra, ví dụ:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/FullBill.png)
 
-_Sau khi ấn "Print" một thông báo sẽ hiện ra: _
+_Sau khi ấn "Print" một thông báo sẽ hiện ra:_
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/EndEmployee.png)
 
 ***
 # 4.Code
 
-Để gọi các FXML khác nhau, ví dụ như [Employee Interfaces}:
+_Để gọi các FXML khác nhau, ví dụ như [Employee Interfaces}:_
 
 ```Java
  @FXML
@@ -161,7 +161,7 @@ _Sau khi ấn "Print" một thông báo sẽ hiện ra: _
     }
 ```
 
-Để Login vào Employee, nhóm đã dùng vòng lặp if-else để kiểm tra tính chính xác của Username và Password:
+_Để Login vào Employee, nhóm đã dùng vòng lặp if-else để kiểm tra tính chính xác của Username và Password:_
 
 ```Java
 @FXML
