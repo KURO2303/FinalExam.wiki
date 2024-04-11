@@ -2,13 +2,13 @@
 
 Thành viên :
 
-Nguyễn Gia Bảo
+Nguyễn Gia Bảo (2301)
 
 ID: KURO2303 (https://github.com/KURO2303)
 
 Chữ ký: 
 
-Bùi Minh Đức
+Bùi Minh Đức (23010513)
 
 ID: ducbui2005hadd (https://github.com/ducbui2005hadd)
 
@@ -42,6 +42,8 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 1. Có thể đọc hiểu và thực hành các bài tập về lập trình hướng đối tượng (OOP)
 
 2. Có thể làm và xây dựng ứng dụng bằng JavaFX và các ứng dụng liên quan
+
+
 
 
 ***
