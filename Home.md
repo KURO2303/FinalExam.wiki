@@ -47,20 +47,38 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 ***
 ### 2. Sơ đồ khối: 
 
-2.1 UML Sequence Diagram
+## 2.1 UML Sequence Diagram
 
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/fad48956-e179-4ced-a948-d597572982bf)
 
-2.2 UML Component Diagram
+## 2.2 UML Component Diagram
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/0362cef0-e961-46fb-a8b1-b999eccd47ba)
 
-2.3 UML Guest Activity Diagram
+## 2.3 UML Guest Activity Diagram
 
 ![image](https://github.com/KURO2303/KuRo/blob/main/GuestUMLDiagram.drawio.png)
 
-2.4 UML Employee Activity Diagram
+## 2.4 UML Employee Activity Diagram
 
 ![image](https://github.com/KURO2303/FinalExam/blob/main/EmployeeActivitice.png)
 
+***
+### 3. Giao diện 
+
+## 3.1 Màn hình chính
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhChinh.png)
+
+Màn hình chính cho 2 lựa chọn đăng nhập: Dành cho Khách hàng (Guest) hoặc dành cho Nhân viên và quản lý khách sạn (Employee)
+
+## 3.2 Màn hình chính dành cho Khách hàng (Guest)
+
+![image](https://github.com/KURO2303/FinalExam/blob/main/ManHinhKhachHang.png)
+
+Màn hình chính dành cho khách có giao diện đơn giản thoải mái để tiện lợi hơn cho khách hàng trong việc đăng kí phòng cũng như hủy, trả phòng.
+
+# 3.2.a Chức năng xem phòng
+
+![image] (https://github.com/KURO2303/FinalExam/blob/main/ViewRoom.png)
