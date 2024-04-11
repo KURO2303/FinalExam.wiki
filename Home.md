@@ -148,6 +148,53 @@ Sau khi ấn "Print" một thông báo sẽ hiện ra:
 ***
 # 4.Code
 
+Để gọi các FXML khác nhau, ví dụ như [Employee Interfaces}:
+
+```Java
+ @FXML
+    void ViewClicked(ActionEvent event) throws IOException {//OPEN RoomList.fxml
+        Parent ViewInterface = FXMLLoader.load(getClass().getResource("RoomList.fxml"));
+        Scene NewViewScene = new Scene(ViewInterface); 
+        Stage window = (Stage)((Button) event.getSource()).getScene().getWindow(); 
+        window.setScene(NewViewScene);
+        window.show();
+    }
+```
+
+Để Login vào Employee, nhóm đã dùng vòng lặp if-else để kiểm tra tính chính xác của Username và Password
+
+```Java
+@FXML
+    void LoginClicked(ActionEvent event) {//LOGIN CHECK
+        String username = hiUser.getText();
+        String password = hiPass.getText();
+        if (username.equals("DucK123") && password.equals("123456")){
+            try {
+                Parent mainInterface = FXMLLoader.load(getClass().getResource("MI.fxml"));
+                Scene mainScene = new Scene(mainInterface); 
+                Stage window = (Stage)((Button) event.getSource()).getScene().getWindow(); 
+                window.setScene(mainScene);
+                window.show();
+            } catch (IOException e) {}
+        } else{
+            try {
+                FXMLLoader loader = new FXMLLoader(getClass().getResource("Invalid.fxml"));
+                Parent root = loader.load();
+                Scene scene = new Scene(root);
+                Stage stage = (Stage) ((Button) event.getSource()).getScene().getWindow();
+                stage.setScene(scene);
+                stage.show();
+            } catch (IOException e) {}
+        }
+    }
+```
+
+Để gọi các FXML khác nhau, ví dụ như [Employee Interfaces}:
+
+
 # 5.Tài liệu tham khảo 
 
-## 5.1 
+- [Thinking In Java 4th Edition, Bruce Eckel](https://nglthu.github.io/Books/java/BruceEckel_Thinking_in_Java_4th_Edition.pdf)
+- [Java 17 Documentation, Oracle](https://docs.oracle.com/en/java/javase/17/)
+- [JavaFX Documentation](https://docs.oracle.com/javase/8/javase-clienttechnologies.htm)
+- Giáo trình Lập trình hướng đối tượng, Khoa CNTT, ĐH Phenikaa 
