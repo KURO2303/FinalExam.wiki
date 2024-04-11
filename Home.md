@@ -60,5 +60,7 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 
 ![image](https://github.com/KURO2303/KuRo/blob/main/GuestUMLDiagram.drawio.png)
 
+2.4 UML Employee Activity Diagram
 
+![image](https://github.com/KURO2303/FinalExam/blob/main/EmployeeActivitice.png)
 
