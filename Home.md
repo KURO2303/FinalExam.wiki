@@ -37,6 +37,8 @@ Chữ ký:
 ***
 # 1. Giới thiệu 
 
+Sau thời kì COVID-19, ngành du lịch có xu hướng hồi phục và phát triển nhanh chóng. Nhiều hình thức du lịch được các quốc gia tìm hiểu và khai thác. Đi kèm với đó, các dịch vụ lưu trú như khách sạn cũng có nhu cầu phát triển. Vậy nên, nhóm 19 mong muốn phát triển một phần mềm quản lí khách sạn nhằm phục vụ cho nhu cầu đó. Mục tiêu của nhóm nhằm giảm tối đa tài nguyên để tiết kiệm chi phí, đồng thời tăng hiệu quả quản lí khách sạn sao cho nhanh chóng và tiện lợi nhất.
+
 Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạn với 2 mục tiêu chính:
 
 1. Có thể đọc hiểu và thực hành các bài tập về lập trình hướng đối tượng (OOP)
@@ -50,7 +52,6 @@ Nhóm em quyết định làm bài tập về xây dựng quản lí khách sạ
 # 2. Sơ đồ khối: 
 
 ## 2.1 UML Sequence Diagram
-
 
 ![image](https://github.com/KURO2303/KuRo/assets/160729722/fad48956-e179-4ced-a948-d597572982bf)
 
